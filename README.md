@@ -154,7 +154,7 @@ appointment-booking-system-mern/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/appointment-booking-system.git
+git clone https://github.com/ajinkya029/appointment-booking-system-mern.git
 ```
 
 ```bash
